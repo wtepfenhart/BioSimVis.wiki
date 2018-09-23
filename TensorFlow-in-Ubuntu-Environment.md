@@ -15,6 +15,7 @@ This Wiki outlines the instructions to install TensorFlow in Ubuntu environment.
 * Ubuntu 16.04 or later (64-bit)
 * TensorFlow with pip
 * Anaconda 5.2 For Linux Installer - 64 bits (Python 2.7)
+* PyCham 2018.2
 * Download all the packages to your local drive use the defaults.
 
 ### 2.3 Python libraries and environmental variables
