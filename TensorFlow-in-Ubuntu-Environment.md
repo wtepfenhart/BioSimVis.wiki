@@ -17,5 +17,10 @@ This Wiki outlines the instructions to install TensorFlow in Ubuntu environment.
 * Anaconda 5.2 For Linux Installer - 64 bits (Python 2.7)
 * Download all the packages to your local drive use the defaults.
 
-### 2.3 Environmental variables
+### 2.3 Python libraries and environmental variables
+* pip scale
+* pip matplotlib
+* pip pil
+* pip pandas
+
 
