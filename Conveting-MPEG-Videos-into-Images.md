@@ -37,4 +37,5 @@ You should consider upgrading via the 'python -m pip install --upgrade pip' comm
 ffmpeg -i <source_mpeg_file> <directory>/%d.jpg -vcodec mjpeg -ss 0:0:0 -t 0:2:0
 
 e.g.  <source_mpeg_file> -test.mp4
+
       <directory> - ffmpeg -i test.mp4  C:/Users/Administrator/Documents/test/images/
