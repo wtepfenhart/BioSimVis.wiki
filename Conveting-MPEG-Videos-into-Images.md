@@ -34,3 +34,4 @@ You should consider upgrading via the 'python -m pip install --upgrade pip' comm
 
 ## Breaking mpeg video into jpg files
 
+ffmpeg -i test.mp4  C:/Users/Admin/Documents/test/images/%d.jpg -vcodec mjpeg -ss 0:0:0 -t 0:2:0
