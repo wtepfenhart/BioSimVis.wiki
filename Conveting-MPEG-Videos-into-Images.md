@@ -39,5 +39,4 @@ ffmpeg -i <source_mpeg_file> <directory>/%d.jpg -vcodec mjpeg -ss 0:0:0 -t 0:2:0
 e.g.  
 
       <directory> - ffmpeg -i test.mp4  C:/Users/Administrator/Documents/test/images/
-
-<source_mpeg_file> - test.mp4
+      <source_mpeg_file> - test.mp4
