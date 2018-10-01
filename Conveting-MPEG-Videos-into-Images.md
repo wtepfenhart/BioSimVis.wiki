@@ -32,6 +32,9 @@ Successfully installed ffmpy3-0.2.3
 You are using pip version 10.0.1, however version 18.0 is available.
 You should consider upgrading via the 'python -m pip install --upgrade pip' command.
 
-## Breaking mpeg video into jpg files
+## Breaking mpeg video into jpg files. Please log into user account with administrator rights.
 
-ffmpeg -i test.mp4  C:/Users/Admin/Documents/test/images/%d.jpg -vcodec mjpeg -ss 0:0:0 -t 0:2:0
+ffmpeg -i <source_mpeg_file> <directory>/%d.jpg -vcodec mjpeg -ss 0:0:0 -t 0:2:0
+
+e.g.  <source_mpeg_file> -test.mp4
+      <directory> - ffmpeg -i test.mp4  C:/Users/Administrator/Documents/test/images/
