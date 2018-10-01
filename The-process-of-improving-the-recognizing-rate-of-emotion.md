@@ -1,5 +1,5 @@
 
-#  1 Overview 
+#  1.0 Overview 
 The wiki introduces the solution of improving the algorithm of recognizing emotion. The neural network based on 6 Convolutional layers and a full connection layer and it received 60% on fer2013.
 
 ## 2.1 Dependencies
