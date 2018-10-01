@@ -10,11 +10,25 @@ ffmpy3 resembles the command line approach FFmpeg uses. It can read from an arbi
 
 ## FFMPEG installation
 
-First set up a new virtual environment in Anaconda. The Anaconda environment is set up in Python 3.6.6 version. Enter te Python virtual environment use command
+First set up a new virtual environment in Anaconda. The Anaconda environment is set up in Python 3.6.6 version. Enter te Python virtual environment use command:
 
  > **activate** _environment_name_
 
-To install ffmpy3 inside the environment. Use the command
+To install ffmpy3 inside the environment. Use the command:
 
  > **pip install ffmpy3**
+
+See confirmation for successful installation:
+
+(mnist) C:\Users\Admin\PycharmProjects\mnist>pip install ffmpy3
+Collecting ffmpy3
+  Downloading https://files.pythonhosted.org/packages/96/7a/4bcefef1b5d7143fc916762563d3d25afc6386a62d71c6b5970fec3a3123/ffmpy3-0.2.3-py3-none-any.whl
+mkl-random 1.0.1 requires cython, which is not installed.
+mkl-fft 1.0.4 requires cython, which is not installed.
+tensorflow 1.10.0 has requirement numpy<=1.14.5,>=1.13.3, but you'll have numpy 1.15.1 which is incompatible.
+tensorflow 1.10.0 has requirement setuptools<=39.1.0, but you'll have setuptools 40.2.0 which is incompatible.
+Installing collected packages: ffmpy3
+Successfully installed ffmpy3-0.2.3
+You are using pip version 10.0.1, however version 18.0 is available.
+You should consider upgrading via the 'python -m pip install --upgrade pip' command.
 
