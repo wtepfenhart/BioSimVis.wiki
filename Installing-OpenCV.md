@@ -1,5 +1,5 @@
 # Purpose
-This procedure explains the steps to Python utility OpenCV for facial recognition.
+This procedure explains the steps to install Python utility OpenCV for visual facial recognition.
 
 ## What is OpenCV?
 
