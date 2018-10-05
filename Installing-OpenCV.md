@@ -21,8 +21,6 @@ Set OpenCV environmental variables and system path:
 
 You should see the following message when installed successful.
 
- > setx -m OPENCV_DIR C:\user\JohnSmith\OpenCV\Build\x64\vc15
-
  > SUCCESS: Specified value was saved.
 
 
