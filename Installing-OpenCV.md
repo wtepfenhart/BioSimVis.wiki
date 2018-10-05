@@ -10,7 +10,7 @@ We are focusing on Python on Ubuntu and Windows for this project.
 ## OpenCV installation on Windows
 
 * Download @ https://sourceforge.net/projects/opencvlibrary/
-      - Choose 32/64-bit package
+    (Choose 32 or 64-bit package for your OS)
 * Install using default settings
 
 
