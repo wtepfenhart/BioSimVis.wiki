@@ -1,6 +1,6 @@
 ## Please install OpenCV prior to run the following commands:
 
-https://github.com/wtepfenhart/BioSimVis/wiki/Installing-OpenCV
+https://preview.tinyurl.com/ybdfotyu
 
 ### Activate the virtual environment
 
@@ -18,3 +18,9 @@ In Python Shell: pip freeze
 
 In Python Shell: pip install pillow --upgrade
 
+### Key commands in Windows PowerShell to set proper privileges to create virtual environments
+
+* get-help about signing
+* get-executionpolicy
+* set-executionpolicy remotesigned
+* set-executionpolicy Unrestricted - Scope CurrentUser
