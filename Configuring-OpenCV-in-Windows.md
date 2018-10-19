@@ -23,4 +23,4 @@ In Python Shell: pip install pillow --upgrade
 * get-help about signing
 * get-executionpolicy
 * set-executionpolicy remotesigned
-* set-executionpolicy Unrestricted - Scope CurrentUser
+* set-executionpolicy Unrestricted -Scope CurrentUser
