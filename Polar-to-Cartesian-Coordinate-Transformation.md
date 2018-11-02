@@ -24,7 +24,7 @@ _cos θ = x / r,_           _hence x = r cos θ_
 _sin θ = y / r,_           _hence y = r sin θ_
 
 
-![Polar <-->Cartesian Transformation](https://ibb.co/cNWiL0)
+![Polar <-->Cartesian Transformation](https://image.ibb.co/byd8nf/Polar-Cartesian.jpg)
 
 
 ##
