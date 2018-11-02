@@ -26,5 +26,20 @@ _sin θ = y / r,_           _hence y = r sin θ_
 
 ![Polar <-->Cartesian Transformation](https://image.ibb.co/byd8nf/Polar-Cartesian.jpg)
 
+## The planar model
+
+Following is the proposed formula for to draw the golden spiral as shown in the Phyllotaxis plant.
+
+![Phyllotaxis Formula](https://image.ibb.co/k8aKcf/Phyllotaxis-formular.png)
+
+Where,
+* _n_ is the ordering number of a floret, counting outward from the
+center. This is the reverse of floret age in a real plant.
+
+* φ is the angle between a reference direction and the position vector of the n<sup>th</sup> floret in a polar coordinate system originating at the center of the capitulum.  It follows that the divergence anglebetween the position vectors of any two successive florets is constant, α = 137.5◦.
+
+
+![Phyllotaxis](https://image.ibb.co/eeQ2xf/phyllotaxis.png)
+
 
 ##
