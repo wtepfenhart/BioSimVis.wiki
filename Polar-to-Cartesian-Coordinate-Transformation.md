@@ -19,12 +19,12 @@ x<sup>2</sup> + y<sup>2</sup> = z<sup>2</sup>
 
 _tan θ = y / x_
 
-_cos θ = x / r,     - hence x = r cos θ_
+_cos θ = x / r,_           _hence x = r cos θ_
 
-_sin θ = y / r,     - hence y = r sin θ_
+_sin θ = y / r,_           _hence y = r sin θ_
 
 
-
+![Polar <-->Cartesian Transformation](https://ibb.co/cNWiL0)
 
 
 ##
