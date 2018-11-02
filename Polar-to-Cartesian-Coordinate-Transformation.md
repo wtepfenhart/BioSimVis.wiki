@@ -15,7 +15,7 @@ In mathematics, the polar coordinate system is a 2-D coordinate system in which 
 ## Polar to Cartesian coordinate transformation
 Mapping Polar coordinates to Cartesian coordinates is equivalent to transform  _T(r,θ)_ = _(x,y)_ where _x_ = _r cosθ_ and _y_ = _sin θ_.
 
-x<sup>2</sup> + y<sup>2</sup> = z<sup>2</sup>
+x<sup>2</sup> + y<sup>2</sup> = r<sup>2</sup>
 
 _tan θ = y / x_
 
